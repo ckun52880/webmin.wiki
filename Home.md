@@ -1,6 +1,6 @@
 # Webmin Resources
 
-The Webmin documentation project wiki can be found at [http://doxfer.webmin.com](http://doxfer.webmin.com/Webmin/Main_Page)
+The Webmin documentation project wiki can be found at [doxfer.webmin.com](http://doxfer.webmin.com/Webmin/Main_Page)
 
 The Webmin home page provides package downloads and apt/yum repository information and can be found at [Webmin.com](http://www.webmin.com)
 
