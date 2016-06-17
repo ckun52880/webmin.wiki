@@ -8,7 +8,7 @@ The first stage of Webmin 2.0 development is ongoing, and is happening *before* 
 
 ## use strict and use warnings throughout Webmin core
 
-The first step to a modern Perl Webmin is to enable strictures and warnings throughout Webmin and every actively maintained module. This project has been ongoing for some time, and still has a few months to go. We would *love* help with this! It is tedious, slow, thankless, work. But, it reveals bugs (we've found bugs that have gone unnoticed for over 15 years in some cases...admittedly, it can't be a very serious bug if nobody noticed it in 15 years, but a bug is a bug, and everybody wants bug-free software).
+The first step to a modern Perl Webmin is to enable strictures and warnings throughout Webmin and every actively maintained module. This project has been ongoing for some time, and still has a few months to go. We would *love* help with this! It is tedious, slow, thankless, work. But, it reveals bugs (we've found bugs that have gone unnoticed for over 15 years in some cases...admittedly, it can't be a very serious bug if nobody noticed it in 15 years, but a bug is a bug, and everybody wants bug-free software), and helps us get ready for the next steps in the process.
 
 Because Webmin development began in a time when Perl 4 was the predominant Perl version, there are still many old school Perl quirks throughout Webmin (like use of "local" instead of "my"). That has often been cargo-culted into new modules and themes by developers who aren't familiar with Perl and are just copy-pasting from whatever bits of Webmin seem relevant.
 
