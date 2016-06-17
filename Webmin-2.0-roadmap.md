@@ -24,7 +24,7 @@ This one is merely cosmetic, but likely useful for programmer happiness and code
 
 # Stage 2 (post-branch; ETA  4th quarter 2016)
 
-Once stage 1 has been completed, we'll begin work on a Modern (or Enlightened) Perl overhaul of Webmin and all core modules. This stage will *break* backward compatibility with both themes and modules. For users of third party modules, or core modules that don't make the cut for Webmin 2.0, Webmin 1.x will continue to see maintenance for several months, and will likely see security updates for at least a year after 2.0 reaches stability.
+Once stage 1 has been completed, we'll begin work on a Modern (or Enlightened) Perl overhaul of Webmin and all core modules. This stage will be the point where we can break backward compatibility for both themes and modules, without feeling guilty. For users of third party modules, or core modules that don't make the cut for Webmin 2.0, Webmin 1.x will continue to see maintenance for several months, and will likely see security updates for at least a year after 2.0 reaches stability (so, sometime in 2017 or 2018).
 
 ## Purge Old Modules
 
