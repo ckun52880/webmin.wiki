@@ -50,7 +50,7 @@ This is when we start making real breaking changes to Webmin, and when we'll re-
 
 ## IO::All, Moo, Type::Tiny, autodie, Try::Tiny?
 
-Webmin has a huge library of helper functions built-in. Partly this is due to history; a lot of this functionality didn't always existed in the standard library or in existing well-maintained projects. It also is due to the requirement that Webmin run with *extremely* minimal dependencies.
+Webmin has a huge library of helper functions built-in. Partly this is due to history; a lot of this functionality didn't always exist in the standard library or in existing well-maintained projects. It also is due to the requirement that Webmin run with *extremely* minimal dependencies (which isn't changing).
 
 The Enlightened Perl project has selected a variety of recommended Perl modules that are known to be well-designed, and to improve readability and conciseness of Perl code. The ones I've mentioned specifically are things I've wanted during my own development. But, many other excellent modules are listed on [Task::Kensho](https://metacpan.org/pod/Task::Kensho).
 
