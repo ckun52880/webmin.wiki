@@ -1,4 +1,4 @@
-Webmin has never broken backward compatibility in any notable way in its nearly 20 years of existence, and thus, it's never had a major version bump (well, aside from the jump from 0.x to 1.x, but that marked stability rather than breakin changes). Not breaking backward compatibility has led to some not insignificant technical debt to accrue, and slowed adoption of more modern Perl coding practices within Webmin core and third party modules.
+Webmin has never broken backward compatibility in any notable way in its nearly 20 years of existence, and thus, it's never had a major version bump (well, aside from the jump from 0.x to 1.x, but that marked stability rather than breaking changes). Not breaking backward compatibility has led to some not insignificant technical debt to accrue, and slowed adoption of more modern Perl coding practices within Webmin core and third party modules.
 
 Webmin 2.0 has the goal of paying off that technical debt in a gradual way, while still resulting in a more flexible and modern core. 2.0 won't break backward compatibility gratuitously, but won't adhere to old coding style and old practices to prevent breakage, either.
 
