@@ -30,9 +30,15 @@ Once stage 1 has been completed, we'll begin work on a Modern (or Enlightened) P
 
 Webmin has a lot of modules. Many of them have dropped in popularity to the point of being very obscure and only having a few users. Many have been subsumed by other modules (File Manager, for example, may be a better way to achieve the goals of the upload/download module, among other things). Because of the scope of this overhaul, bringing over modules with only a handful of users isn't worthwhile; 1.0 will stick around to accommodate those users. They're probably on an old OS version, anyway, and will need to stick with old Webmin, anyway, because of the next step.
 
+## Purge old Operating Systems support
+
+Irix, Trustix Linux, United Linux, Corel Linux, Coherent, SoL Linux, Cobalt Linux, OSF1/Tru64. At least these, and maybe a few others. None of them have had releases in the past decade, and if anyone is still running them, using a new Webmin version is the least of their worries.
+
+The benefits of purging ancient operating systems: Less surface area to test, smaller distribution, looks simpler to new developers (the size and scope of Webmin is very intimidating to new developers). And, if anyone is still using any of these systems (except in a retro or museum context), they need to be encouraged in any way possible to stop doing so.
+
 ## Require a modern(ish) Perl version
 
-Webmin currently runs on any Perl all the way back to about 5.8.4. That's a quite old version, and many modern Perl libraries won't work well with it. It also limits our use of some modern features of the language. At this stage, we'll add "use 5.10.1" to the standard preamble of every Perl file (along with strict and warnings). This is the version of Perl shipped with RHEL/CentOS 6, and is likely to be the oldest Perl version in common use at the time of Webmin 2.0s release into stability. RHEL/CentOS 5 will reach end of life right around the time Webmin 2.0 is branched (and it'll be a few months after that before it is called stable), so this shouldn't effect anyone running a supported OS version. 5.10 is considered the minimum version for a "Modern Perl" project.
+Webmin currently runs on any Perl all the way back to about 5.8.4. That's a quite old version (2004!), and many modern Perl libraries won't work well with it. It also limits our use of some modern features of the language. At this stage, we'll add "use 5.10.1" to the standard preamble of every Perl file (along with strict and warnings). This is the version of Perl shipped with RHEL/CentOS 6, and is likely to be the oldest Perl version in common use at the time of Webmin 2.0s release into stability. RHEL/CentOS 5 will reach end of life right around the time Webmin 2.0 is branched (and it'll be a few months after that before it is called stable), so this shouldn't effect anyone running a supported OS version. 5.10 is considered the minimum version for a "Modern Perl" project.
 
 # Stage 3 (before the breaking really starts; ETA 1st quarter 2017)
 
