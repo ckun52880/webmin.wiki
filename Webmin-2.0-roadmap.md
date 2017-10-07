@@ -4,7 +4,7 @@ Webmin 2.0 has the goal of paying off that technical debt in a gradual way, whil
 
 # Stage 1 (pre-branch; ETA currently ongoing)
 
-The first stage of Webmin 2.0 development is ongoing, and is happening *before* we make a Webmin 2.0 branch. All of these changes will be committed to Webmin 1.x, and will involve no major architectural changes. These changes are more of a clean up than an upgrade.
+The first stage of Webmin 2.0 development is ongoing, and will continue during the Webmin 2.0 branch. Many of these changes will be committed to Webmin 1.x, and will involve no major architectural changes. These changes are more of a clean up than an upgrade.
 
 ## use strict and use warnings throughout Webmin core
 
@@ -24,11 +24,11 @@ This one is merely cosmetic, but likely useful for programmer happiness and code
 
 # Stage 2 (post-branch; ETA  4th quarter 2016)
 
-Once stage 1 has been completed, we'll begin work on a Modern (or Enlightened) Perl overhaul of Webmin and all core modules. This stage will be the point where we can break backward compatibility for both themes and modules, without feeling guilty. For users of third party modules, or core modules that don't make the cut for Webmin 2.0, Webmin 1.x will continue to see maintenance for several months, and will likely see security updates for at least a year after 2.0 reaches stability (so, sometime in 2017 or 2018).
+Once stage 1 has been completed, we'll begin work on a Modern (or Enlightened) Perl overhaul of Webmin and all core modules. This stage will be the point where we can break backward compatibility for both themes and modules, without feeling guilty. For users of third party modules, or core modules that don't make the cut for Webmin 2.0, Webmin 1.x will continue to see maintenance for several months, and will likely see security updates for at least a year after 2.0 reaches stability (so, sometime in 2018 or 2019).
 
 ## Purge Old Modules
 
-Webmin has a lot of modules. Many of them have dropped in popularity to the point of being very obscure and only having a few users. Many have been subsumed by other modules (File Manager, for example, may be a better way to achieve the goals of the upload/download module, among other things). Because of the scope of this overhaul, bringing over modules with only a handful of users isn't worthwhile; 1.0 will stick around to accommodate those users. They're probably on an old OS version, anyway, and will need to stick with old Webmin, anyway, because of the next step.
+Webmin has a lot of modules. Many of them have dropped in popularity to the point of being very obscure and only having a few users. Many have been subsumed by other modules (File Manager, for example, may be a better way to achieve the goals of the upload/download module, among other things). Because of the scope of this overhaul, bringing over modules with only a handful of users isn't worthwhile; 1.x will stick around to accommodate those users. They're probably on an old OS version, anyway, and will need to stick with old Webmin, anyway, because of the next step.
 
 ## Purge old Operating Systems support
 
@@ -38,9 +38,9 @@ The benefits of purging ancient operating systems: Less surface area to test, sm
 
 ## Require a modern(ish) Perl version
 
-Webmin currently runs on any Perl all the way back to about 5.8.4. That's a quite old version (2004!), and many modern Perl libraries won't work well with it. It also limits our use of some modern features of the language. At this stage, we'll add "use 5.10.1" to the standard preamble of every Perl file (along with strict and warnings). This is the version of Perl shipped with RHEL/CentOS 6, and is likely to be the oldest Perl version in common use at the time of Webmin 2.0s release into stability. RHEL/CentOS 5 will reach end of life right around the time Webmin 2.0 is branched (and it'll be a few months after that before it is called stable), so this shouldn't effect anyone running a supported OS version. 5.10 is considered the minimum version for a "Modern Perl" project.
+Webmin currently runs on any Perl all the way back to about 5.8.4. That's a quite old version (2004!), and many modern Perl libraries won't work at all with it. It also limits our use of some modern features of the language. At this stage, we'll add "use 5.10.1" to the standard preamble of every Perl file (along with strict and warnings). This is the version of Perl shipped with RHEL/CentOS 6, and is likely to be the oldest Perl version in common use at the time of Webmin 2.0s release into stability. RHEL/CentOS 5 was the last distro to support a Perl version older than 5.10.1 and it reached end of life early in 2016, so there are no living operating systems with an older Perl than 5.10.1.
 
-# Stage 3 (before the breaking really starts; ETA 1st quarter 2017)
+# Stage 3
 
 ## Increase Test Coverage
 
@@ -50,11 +50,9 @@ A major re-factor is big project, and it's easy to make mistakes when touching a
 
 Performance is super important for a project as big and as heavily used as Webmin. Adding a performance testing harness would be a good start on making it easier to find hot spots and optimize for a faster user interface with lower CPU and memory usage. NYTProf seems to be the best tool for the job, but many other tools exist, and we'll likely want to integrate at least one into our standard test suite to spot newly introduced bottlenecks.
 
-# Stage 4 (breaking everything; ETA 2nd quarter 2017)
+# Stage 4 (breaking/fixing everything; ETA ?)
 
-This is when we start making real breaking changes to Webmin, and when we'll re-architect things that are currently rough around the edges.
-
-## IO::All, Moo, Type::Tiny, autodie, Try::Tiny?
+## Mojo, IO::All, Moo, Type::Tiny, autodie, Try::Tiny?
 
 Webmin has a huge library of helper functions built-in. Partly this is due to history; a lot of this functionality didn't always exist in the standard library or in existing well-maintained projects. It also is due to the requirement that Webmin run with *extremely* minimal dependencies (which isn't changing).
 
@@ -64,7 +62,7 @@ The goal of this change is to make Webmin more readable and hackable by anyone w
 
 In short: If it's a complicated problem (like IO, exceptions, OO) and there's a good pure-Perl solution in the CPAN, we should consider pulling it in and replacing the web-lib functions with modern-ish OO variants. (That's not always the right answer, but, it's definitely worth looking at.)
 
-# Stage 5 (beta release; ETA when it's ready)
+# Stage 5 (beta release ETA ??)
 
 This one is just rolling 2.0 out to a wider user base to see how broken it is when more users are poking at it.
 
